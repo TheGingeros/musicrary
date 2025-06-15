@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Musicrary</string>
+
+    <string name="songs">Songs</string>
+    <string name="favorites">Favorites</string>
+
+    <string name="title">Title</string>
+    <string name="artist">Artist</string>
+    <string name="cover">Song cover</string>
+    <string name="search_songs">Search songs</string>
+    <string name="no_songs">No songs added yet</string>
+
+    <string name="back">Back</string>
+    <string name="favorite">Favorite</string>
+    <string name="no_favorites">No favorites yet</string>
+    <string name="search">Search</string>
+    <string name="clear">Clear</string>
+    <string name="add">Add</string>
+</resources>
