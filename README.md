@@ -30,17 +30,18 @@ Musicrary follows a clean MVVM architecture with a repository pattern:
 
 ## 📁 Project Structure
 
-features/
-└── song/
-├── data/
-│ ├── api/ # Remote data source (Ktor)
-│ ├── data/ # Local data source (Room)
-│ └── SongRepository.kt # Merges local + remote logic
-├── domain/ # Song model
-└── presentation/
-├── list/ # Main song list screen
-├── search/ # Song search screen
-└── detail/ # Detail view screen
+- `features/`
+  - `song/`
+    - `data/`
+      - `api/` – Remote data source (Ktor)
+      - `data/` – Local data source (Room)
+      - `SongRepository.kt` – Merges local and remote data logic
+    - `domain/` – Song model
+    - `presentation/`
+      - `list/` – Main song list screen
+      - `search/` – Song search screen
+      - `detail/` – Detail view screen
+
 
 ## 🚀 Getting Started
 
