@@ -13,7 +13,7 @@ private val fontFamily = FontFamily(
     Font(R.font.inter_bold, weight = FontWeight.Bold),
 )
 
-val HomeworkTypography = Typography(
+val Typography = Typography(
     headlineLarge = TextStyle(
         fontWeight = FontWeight.Bold,
         fontSize = 28.sp,

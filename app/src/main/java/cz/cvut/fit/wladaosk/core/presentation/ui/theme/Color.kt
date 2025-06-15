@@ -3,7 +3,7 @@ package cz.cvut.fit.wladaosk.core.presentation.ui.theme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-val HomeworkLightColorSchema = lightColorScheme(
+val LightColorSchema = lightColorScheme(
     primary = Color(0xFF0000FF),
     primaryContainer = Color(0xFFF4F4F9),
     secondaryContainer = Color(0xFFFFFFFF),
@@ -15,7 +15,7 @@ val HomeworkLightColorSchema = lightColorScheme(
     onPrimaryContainer = Color(0xFFE0E0FF),
 )
 
-val HomeworkDarkColorSchema = lightColorScheme(
+val DarkColorSchema = lightColorScheme(
     primary = Color(0xFF9595FE),
     primaryContainer = Color(0xFF181819),
     secondaryContainer = Color(0xFF2E2E2F),
